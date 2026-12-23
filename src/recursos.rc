@@ -1,8 +1,12 @@
 1 RCDATA "f1.ttf"
 2 RCDATA "f2.ttf"
 3 RCDATA "f3.ttf"
+4 RCDATA "f4.ttf"
+5 RCDATA "f5.ttf"
+6 RCDATA "f6.ttf"
+7 RCDATA "f7.ttf"
 1 VERSIONINFO
-FILEVERSION 1,0,0,0
+FILEVERSION 1,1,0,0
 BEGIN
  BLOCK "StringFileInfo"
  BEGIN
@@ -11,7 +15,7 @@ BEGIN
    VALUE "FileDescription", "DmC Debug Menu"
    VALUE "ProductName", "DmC Debug Menu"
    VALUE "CompanyName", "HaDezOG"
-   VALUE "FileVersion", "1.0"
+   VALUE "FileVersion", "1.1"
    VALUE "LegalCopyright", "MIT License"
   END
  END

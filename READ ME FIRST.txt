@@ -1,4 +1,4 @@
-DmC Debug Menu 1.0
+DmC Debug Menu 1.1
 
 INSTALL
 1. Close the game.
@@ -6,6 +6,9 @@ INSTALL
    Steam: right click DmC > Manage > Browse local files.
    Already using another .asi mod with a dinput8.dll? Keep yours if it is Ultimate ASI Loader.
 3. Play, and open the menu with Back + Start (Share + Options, Select + Start) or F1.
+
+LANGUAGE
+The menu opens in the language of your game. To choose another one, use Settings.
 
 YOUR SAVE
 Options marked "Saves" (weapons, upgrades, orbs and starting a mission) change your save for good.
@@ -25,6 +28,7 @@ ESPAÑOL
 1. Cierra el juego.
 2. Copia la carpeta Binaries dentro de la carpeta "DmC Devil May Cry".
 3. Juega y abre el menú con Select + Start (Share + Options, Back + Start) o F1.
+El menú se abre en el idioma de tu juego. Para elegir otro, usa Ajustes.
 Las opciones marcadas "Se guarda" cambian tu partida para siempre. Antes de la primera, el mod
 copia tu partida en Binaries\Win32\DmC-Debug-Menu backups.
 Para desinstalar, borra DmC-Debug-Menu.asi y .ini de Binaries\Win32.

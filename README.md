@@ -16,7 +16,7 @@ A cheat and debug menu for **DmC: Devil May Cry** on PC, made for a controller. 
 | **Arsenal** | Unlock everything, or each weapon on its own |
 | **Orbs** | Red and white orbs, upgrade points, gold orbs, more health, more Devil Trigger |
 | **Travel** | Training room, any mission, main menu |
-| **Settings** | English or Spanish, Xbox or PlayStation buttons |
+| **Settings** | 10 languages, Xbox or PlayStation buttons |
 
 Calling in enemies, then clearing them all at once:
 
@@ -26,6 +26,16 @@ Calling in enemies, then clearing them all at once:
 |---|---|
 | ![Dante tab](docs/dante.jpg) | ![Time tab](docs/time.jpg) |
 | ![Arsenal tab](docs/arsenal.jpg) | ![Fighting a crowd](docs/fight.gif) |
+
+## Languages
+
+English, Spanish, German, French, Italian, Russian, Brazilian Portuguese, Polish, Dutch and Japanese: the ones the game has on Steam.
+
+![The menu in six languages](docs/languages.jpg)
+
+The menu opens in the language of your game, by itself. It recognizes the text file the game has just loaded by what it says, so it's also right with language mods and with text files replaced by hand. If it can't, it asks Steam, and then Windows. You can choose another one in Settings.
+
+Enemies, weapons, orbs and moves have the names the game uses in each language. The rest was translated with AI assistance and not checked by native speakers. If you see a mistake, open an issue.
 
 ## Controls
 
@@ -59,8 +69,9 @@ Everything else lasts until you close the game.
 ## Good to know
 
 - **Enemies need a mission.** The training room doesn't include their data. All 18 were spawned in the mission used for testing, and the menu tells you if one isn't available where you are. Aim the camera at the floor, because that's where they appear.
-- **Tested on both Steam versions of the game**, the regular package and the Japanese one (build 18562629), at 2560x1080. Everything was tried on the Japanese one. On the regular one: opening the menu, going to a mission, giving orbs and spawning. If the menu doesn't recognize your version, it changes nothing.
+- **1.0 was tested on both Steam versions of the game**, the regular package and the Japanese one (build 18562629), at 2560x1080. Everything was tried on the Japanese one. On the regular one: opening the menu, going to a mission, giving orbs and spawning. If the menu doesn't recognize your version, it changes nothing.
 - It isn't the Xbox 360 menu itself. The interface is new, and no file from the console version is used.
+- **Languages in 1.1:** automatic detection was tested in the game with Spanish, and with the text files of all ten outside it. On the game screen, seven were checked: English, Spanish, German, French, Italian, Russian and Portuguese.
 - Vergil's Downfall and unlocking weapons one by one haven't been tested.
 - If something fails, open an issue with `Binaries\Win32\DmC-Debug-Menu.log`.
 
@@ -78,14 +89,14 @@ Un menú de trucos y depuración para **DmC: Devil May Cry** en PC, pensado para
 
 **Instalar:** cierra el juego, abre [DmC-Debug-Menu-Setup.exe](https://github.com/RFC12/DmC-Debug-Menu/releases/latest) y elige Instalar. Encuentra el juego solo y también sirve para desinstalar. No está firmado, así que Windows puede preguntarte antes de abrirlo. Si prefieres hacerlo a mano, descarga el zip y copia su carpeta `Binaries` dentro de la carpeta `DmC Devil May Cry`.
 
-- **Idioma:** sale en español si tu Windows está en español. También se cambia en Ajustes.
+- **Idioma:** se abre solo en el idioma de tu juego. Tiene los diez que el juego ofrece en Steam, y también se cambia en Ajustes.
 - **Tu partida:** las opciones marcadas «Se guarda» la cambian para siempre. El menú pide confirmación y antes hace una copia en `Binaries\Win32\DmC-Debug-Menu backups`.
 - **Enemigos:** hace falta estar en una misión; la sala de entrenamiento no trae sus datos. Apunta la cámara al suelo.
 
 ## Credits
 
 - [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) by ThirteenAG (MIT), included in the download.
-- Fonts: Barlow Condensed and Big Shoulders Stencil (SIL Open Font License), embedded under other names.
+- Fonts: Barlow Condensed, Big Shoulders Stencil, Roboto Condensed and Noto Sans JP (SIL Open Font License), embedded under other names.
 - The code, this text and the design were made with AI assistance. Screenshots are from the real game.
 
 MIT License. This is a fan project, not affiliated with Capcom or Ninja Theory. DmC: Devil May Cry is a trademark of Capcom.
