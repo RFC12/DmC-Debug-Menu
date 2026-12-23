@@ -1,4 +1,4 @@
-DmC Debug Menu 1.1
+DmC Debug Menu 1.2
 
 INSTALL
 1. Close the game.

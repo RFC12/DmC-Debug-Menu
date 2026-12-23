@@ -71,7 +71,8 @@ Everything else lasts until you close the game.
 - **Enemies need a mission.** The training room doesn't include their data. All 18 were spawned in the mission used for testing, and the menu tells you if one isn't available where you are. Aim the camera at the floor, because that's where they appear.
 - **1.0 was tested on both Steam versions of the game**, the regular package and the Japanese one (build 18562629), at 2560x1080. Everything was tried on the Japanese one. On the regular one: opening the menu, going to a mission, giving orbs and spawning. If the menu doesn't recognize your version, it changes nothing.
 - It isn't the Xbox 360 menu itself. The interface is new, and no file from the console version is used.
-- **Languages in 1.1:** automatic detection was tested in the game with Spanish, and with the text files of all ten outside it. On the game screen, seven were checked: English, Spanish, German, French, Italian, Russian and Portuguese.
+- **Languages:** automatic detection was tested in the game with Spanish and Japanese, and with the text files of all ten outside it. On the game screen, eight were checked: English, Spanish, German, French, Italian, Russian, Portuguese and Japanese.
+- **Options that did nothing:** in 1.0 and 1.1, with the game in Japanese, the menu said to start playing first even during a mission. Fixed in 1.2. If it happens to you, update.
 - Vergil's Downfall and unlocking weapons one by one haven't been tested.
 - If something fails, open an issue with `Binaries\Win32\DmC-Debug-Menu.log`.
 
