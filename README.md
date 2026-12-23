@@ -2,7 +2,7 @@
 
 A cheat and debug menu for **DmC: Devil May Cry** on PC, made for a controller. It is inspired by the Xbox 360 debug menu, opens with **Back + Start**, and uses the developer commands that are still inside the PC game.
 
-![Dante next to a crowd of enemies called in from the menu](docs/army.jpg)
+![Two clones of Dante fighting four Elite Stygians beside the player](docs/allies.jpg)
 
 [**Download**](https://github.com/RFC12/DmC-Debug-Menu/releases/latest) · [Video](https://github.com/RFC12/DmC-Debug-Menu/releases/download/v1.0/DmC-Debug-Menu-demo.mp4) · [Nexus Mods](https://www.nexusmods.com/dmcdevilmaycry/mods/428) · [En español](#en-español)
 
@@ -11,12 +11,35 @@ A cheat and debug menu for **DmC: Devil May Cry** on PC, made for a controller. 
 | Tab | Options |
 |---|---|
 | **Dante** | Invulnerable, one-hit kills, quadruple damage, infinite Devil Trigger, infinite Overdrive, fill either one |
+| **Characters** | Play as any of 13 characters or 21 monsters, with a picture of each, and go back to normal |
+| **Allies** | Clones of Dante and Vergil, or any monster, that follow you and fight your enemies. Up to 8 |
 | **Time** | Game speed from 0.1x to 3x, freeze everyone else, hide the HUD, field of view, no combat cameras, no hit pause |
-| **Enemies** | Spawn any of 18 enemies, kill all, stop them from attacking |
+| **Enemies** | Spawn any of 21 enemies in front, behind, to a side or all around, up to 8 at once. Change the enemy of the training room, kill all, stop them from attacking |
 | **Arsenal** | Unlock everything, or each weapon on its own |
 | **Orbs** | Red and white orbs, upgrade points, gold orbs, more health, more Devil Trigger |
 | **Travel** | Training room, any mission, main menu |
+| **Scenes** | Skip the scene that is playing, always skip scenes, skip the logos when the game opens |
 | **Settings** | 10 languages, Xbox or PlayStation buttons |
+
+## Characters and monsters
+
+![Choosing Vergil in the Characters tab](docs/characters.jpg)
+
+- **Characters:** Dante, white hair, classic, Dark Dante, Neo Dante, Hollow Dante, Vergil and two more of his looks, Kat, Phineas and Mundus in human form. Dante and Vergil fight with their own moves. Those who don't have any (Kat, Phineas and Mundus) fight like Vergil.
+- **Monsters:** you move with the left stick or WASD and attack with the monster's own moves. The main button chains its attacks and each of the others goes straight to one.
+
+| Attack | Xbox | PlayStation | Keyboard and mouse |
+|---|---|---|---|
+| Chain | Y | △ | Left click |
+| Second to eighth | B, X, A, RB, LB, RT, LT | ○, □, ✕, R1, L1, R2, L2 | Right click, F, Space, E, Q, R, C |
+
+If the monster dies, you go back to being Dante. The pictures are read from your own copy of the game while you play. None is included in the download.
+
+## Allies
+
+![Calling two clones of Dante](docs/call.jpg)
+
+Each ally chooses its own target, spreads out from the others, waits for its chance, and comes back to your side afterwards. It works whoever you're playing as, so you can be a monster with two Dantes behind you. Enemies turn on whoever is closest, and the blows count on both sides. Your attacks don't hurt your allies, and theirs don't hurt you.
 
 Calling in enemies, then clearing them all at once:
 
@@ -68,7 +91,11 @@ Everything else lasts until you close the game.
 
 ## Good to know
 
-- **Enemies need a mission.** The training room doesn't include their data. All 18 were spawned in the mission used for testing, and the menu tells you if one isn't available where you are. Aim the camera at the floor, because that's where they appear.
+- **What was tried in 1.3:** the 13 characters and 20 of the 21 monsters one by one in the training room, and Vergil, two monsters, clones and spawning also inside mission 2, always on the Japanese package. Monsters were tested with keyboard and mouse. The controller uses the same code but nobody has tried it yet.
+- **Scenes:** skipping was tested with the ones that open mission 2, which are made in real time. Filmed scenes are skipped the same way as the logos, but no mission with one was played.
+- **During a scene** you can't change character or call anybody: the menu asks you to wait or skip it. If you're a monster, you become Dante while it lasts.
+- **The giants aren't in the list** (Poison, Bob Barbas and Mundus as a demon), and neither is the Imprisoner. They only work in their own arenas, and the last one closed the game.
+- **Boss fights** with allies haven't been tested. Bosses only pay attention to you, although their blows also reach whoever is close.
 - **1.0 was tested on both Steam versions of the game**, the regular package and the Japanese one (build 18562629), at 2560x1080. Everything was tried on the Japanese one. On the regular one: opening the menu, going to a mission, giving orbs and spawning. If the menu doesn't recognize your version, it changes nothing.
 - It isn't the Xbox 360 menu itself. The interface is new, and no file from the console version is used.
 - **Languages:** automatic detection was tested in the game with Spanish and Japanese, and with the text files of all ten outside it. On the game screen, eight were checked: English, Spanish, German, French, Italian, Russian, Portuguese and Japanese.
@@ -78,7 +105,7 @@ Everything else lasts until you close the game.
 
 ## How it works
 
-The plugin finds Unreal Engine's object and name tables in memory, takes the player controller and calls `ConsoleCommand` with commands such as `God`, `SpawnEnemy` or `Slomo`, always on the game's own thread. Switches show the game's real state where it can be read, and are set again after a loading screen. The menu is drawn on Direct3D 9 just before each frame is shown.
+The plugin finds Unreal Engine's object and name tables in memory, takes the player controller and calls `ConsoleCommand` with commands such as `God` or `Slomo`, or the game's own functions for characters and enemies, always on the game's own thread. Switches show the game's real state where it can be read, and are set again after a loading screen. The menu is drawn on Direct3D 9 just before each frame is shown.
 
 To build it, install mingw-w64 and run `./build.sh`. It leaves the plugin in `build/`.
 
@@ -92,7 +119,10 @@ Un menú de trucos y depuración para **DmC: Devil May Cry** en PC, pensado para
 
 - **Idioma:** se abre solo en el idioma de tu juego. Tiene los diez que el juego ofrece en Steam, y también se cambia en Ajustes.
 - **Tu partida:** las opciones marcadas «Se guarda» la cambian para siempre. El menú pide confirmación y antes hace una copia en `Binaries\Win32\DmC-Debug-Menu backups`.
-- **Enemigos:** hace falta estar en una misión; la sala de entrenamiento no trae sus datos. Apunta la cámara al suelo.
+- **Personajes:** juega con 13 personajes o 21 monstruos, cada uno con su imagen. Los que no tienen golpes propios pelean como Vergil.
+- **Aliados:** clones de Dante y Vergil, o cualquier monstruo, que te siguen y pelean por su cuenta contra tus enemigos.
+- **Enemigos:** salen delante, detrás, a un lado o alrededor, también en la sala de entrenamiento, donde además puedes cambiar el enemigo.
+- **Escenas:** salta la que se está viendo, sáltalas siempre o quita los logos al abrir el juego.
 
 ## Credits
 

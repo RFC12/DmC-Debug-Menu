@@ -6,7 +6,7 @@
 6 RCDATA "f6.ttf"
 7 RCDATA "f7.ttf"
 1 VERSIONINFO
-FILEVERSION 1,2,0,0
+FILEVERSION 1,3,0,0
 BEGIN
  BLOCK "StringFileInfo"
  BEGIN
@@ -15,7 +15,7 @@ BEGIN
    VALUE "FileDescription", "DmC Debug Menu"
    VALUE "ProductName", "DmC Debug Menu"
    VALUE "CompanyName", "HaDezOG"
-   VALUE "FileVersion", "1.2"
+   VALUE "FileVersion", "1.3"
    VALUE "LegalCopyright", "MIT License"
   END
  END
