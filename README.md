@@ -4,7 +4,7 @@ A cheat and debug menu for **DmC: Devil May Cry** on PC, made for a controller. 
 
 ![Dante next to a crowd of enemies called in from the menu](docs/army.jpg)
 
-[**Download**](https://github.com/RFC12/DmC-Debug-Menu/releases/latest) · [Video](https://github.com/RFC12/DmC-Debug-Menu/releases/download/v1.0/DmC-Debug-Menu-demo.mp4) · [En español](#en-español)
+[**Download**](https://github.com/RFC12/DmC-Debug-Menu/releases/latest) · [Video](https://github.com/RFC12/DmC-Debug-Menu/releases/download/v1.0/DmC-Debug-Menu-demo.mp4) · [Nexus Mods](https://www.nexusmods.com/dmcdevilmaycry/mods/428) · [En español](#en-español)
 
 ## What it does
 
