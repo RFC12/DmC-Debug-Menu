@@ -1,0 +1,93 @@
+# DmC Debug Menu
+
+A cheat and debug menu for **DmC: Devil May Cry** on PC, made for a controller. It is inspired by the Xbox 360 debug menu, opens with **Back + Start**, and uses the developer commands that are still inside the PC game.
+
+![Dante next to a crowd of enemies called in from the menu](docs/army.jpg)
+
+[**Download**](https://github.com/RFC12/DmC-Debug-Menu/releases/latest) · [Video](https://github.com/RFC12/DmC-Debug-Menu/releases/download/v1.0/DmC-Debug-Menu-demo.mp4) · [En español](#en-español)
+
+## What it does
+
+| Tab | Options |
+|---|---|
+| **Dante** | Invulnerable, one-hit kills, quadruple damage, infinite Devil Trigger, infinite Overdrive, fill either one |
+| **Time** | Game speed from 0.1x to 3x, freeze everyone else, hide the HUD, field of view, no combat cameras, no hit pause |
+| **Enemies** | Spawn any of 18 enemies, kill all, stop them from attacking |
+| **Arsenal** | Unlock everything, or each weapon on its own |
+| **Orbs** | Red and white orbs, upgrade points, gold orbs, more health, more Devil Trigger |
+| **Travel** | Training room, any mission, main menu |
+| **Settings** | English or Spanish, Xbox or PlayStation buttons |
+
+Calling in enemies, then clearing them all at once:
+
+![Calling in enemies and killing them all](docs/army.gif)
+
+| | |
+|---|---|
+| ![Dante tab](docs/dante.jpg) | ![Time tab](docs/time.jpg) |
+| ![Arsenal tab](docs/arsenal.jpg) | ![Fighting a crowd](docs/fight.gif) |
+
+## Controls
+
+| | Controller | Keyboard | Mouse |
+|---|---|---|---|
+| Open or close | Back + Start (Share + Options, Select + Start) | F1 | |
+| Move | D-pad or left stick | Arrows or WASD | Pointer or wheel |
+| Change tab | LB / RB (L1 / R1) | Q / E | Click the tab |
+| Select | A (✕) | Enter | Click |
+| Change a value | Left / right | Left / right | Click either side |
+| Back | B (○) | Esc | Right click |
+
+The game doesn't receive your input while the menu is open. Button icons follow the controller you connect. A PlayStation controller needs Steam Input or a similar tool, as the game itself does.
+
+## Install
+
+1. Close the game.
+2. Download the zip and copy its `Binaries` folder into the `DmC Devil May Cry` folder. In Steam: right click DmC > Manage > Browse local files.
+3. Play and press Back + Start or F1.
+
+To uninstall, delete `DmC-Debug-Menu.asi` and `.ini` from `Binaries\Win32`, and `dinput8.dll` if no other mod uses it.
+
+## Your save
+
+Options marked **Saves** change your save for good: weapons, upgrades, orbs and starting a mission. The menu asks you to press twice, and before the first one it copies your save to `Binaries\Win32\DmC-Debug-Menu backups`. It never deletes those copies. If the copy fails, nothing is changed.
+
+![Confirmation before changing the save](docs/save.jpg)
+
+Everything else lasts until you close the game.
+
+## Good to know
+
+- **Enemies need a mission.** The training room doesn't include their data. All 18 were spawned in the mission used for testing, and the menu tells you if one isn't available where you are. Aim the camera at the floor, because that's where they appear.
+- **Two versions of the game exe exist on Steam**, one in the regular package and one in the Japanese package. The menu was tested on the Japanese one (build 18562629) at 2560x1080. It looks for the game's code instead of fixed addresses, so it's meant to work on both, but the regular one hasn't been tested. If it isn't recognized, nothing is changed.
+- It isn't the Xbox 360 menu itself. The interface is new, and no file from the console version is used.
+- Still being tested: starting a mission from the menu and unlocking weapons one by one.
+- Vergil's Downfall hasn't been tested.
+- If something fails, open an issue with `Binaries\Win32\DmC-Debug-Menu.log`.
+
+## How it works
+
+The plugin finds Unreal Engine's object and name tables in memory, takes the player controller and calls `ConsoleCommand` with commands such as `God`, `SpawnEnemy` or `Slomo`, always on the game's own thread. Switches show the game's real state where it can be read, and are set again after a loading screen. The menu is drawn on Direct3D 9 just before each frame is shown.
+
+To build it, install mingw-w64 and run `./build.sh`.
+
+## En español
+
+Un menú de trucos y depuración para **DmC: Devil May Cry** en PC, pensado para jugar con mando. Se abre con **Select + Start** o **F1** y usa las órdenes de desarrollo que siguen dentro del juego.
+
+![El menú en español](docs/es.jpg)
+
+**Instalar:** cierra el juego, descarga el zip y copia su carpeta `Binaries` dentro de la carpeta `DmC Devil May Cry`. En Steam: clic derecho en DmC > Administrar > Ver archivos locales.
+
+- **Idioma:** sale en español si tu Windows está en español. También se cambia en Ajustes.
+- **Tu partida:** las opciones marcadas «Se guarda» la cambian para siempre. El menú pide confirmación y antes hace una copia en `Binaries\Win32\DmC-Debug-Menu backups`.
+- **Enemigos:** hace falta estar en una misión; la sala de entrenamiento no trae sus datos. Apunta la cámara al suelo.
+- **Desinstalar:** borra `DmC-Debug-Menu.asi` y `.ini` de `Binaries\Win32`.
+
+## Credits
+
+- [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) by ThirteenAG (MIT), included in the download.
+- Fonts: Barlow Condensed and Big Shoulders Stencil (SIL Open Font License), embedded under other names.
+- The code, this text and the design were made with AI assistance. Screenshots are from the real game.
+
+MIT License. This is a fan project, not affiliated with Capcom or Ninja Theory. DmC: Devil May Cry is a trademark of Capcom.

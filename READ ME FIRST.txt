@@ -1,0 +1,30 @@
+DmC Debug Menu 1.0
+
+INSTALL
+1. Close the game.
+2. Copy the Binaries folder into the "DmC Devil May Cry" folder.
+   Steam: right click DmC > Manage > Browse local files.
+   Already using another .asi mod with a dinput8.dll? Keep yours if it is Ultimate ASI Loader.
+3. Play, and open the menu with Back + Start (Share + Options, Select + Start) or F1.
+
+YOUR SAVE
+Options marked "Saves" (weapons, upgrades, orbs and starting a mission) change your save for good.
+Before the first one, the mod copies your save to
+Binaries\Win32\DmC-Debug-Menu backups. It never deletes those copies.
+To go back: close the game, turn off Steam Cloud for DmC, and copy the files over the ones in
+Steam\userdata\<your id>\220440\remote, removing the number at the start of each name.
+
+UNINSTALL
+Delete DmC-Debug-Menu.asi and .ini from Binaries\Win32.
+Delete dinput8.dll too if no other mod uses it.
+
+If something fails, share Binaries\Win32\DmC-Debug-Menu.log.
+
+
+ESPAÑOL
+1. Cierra el juego.
+2. Copia la carpeta Binaries dentro de la carpeta "DmC Devil May Cry".
+3. Juega y abre el menú con Select + Start (Share + Options, Back + Start) o F1.
+Las opciones marcadas "Se guarda" cambian tu partida para siempre. Antes de la primera, el mod
+copia tu partida en Binaries\Win32\DmC-Debug-Menu backups.
+Para desinstalar, borra DmC-Debug-Menu.asi y .ini de Binaries\Win32.

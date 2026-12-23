@@ -1,0 +1,22 @@
+1 RCDATA "f1.ttf"
+2 RCDATA "f2.ttf"
+3 RCDATA "f3.ttf"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "FileDescription", "DmC Debug Menu"
+   VALUE "ProductName", "DmC Debug Menu"
+   VALUE "CompanyName", "HaDezOG"
+   VALUE "FileVersion", "1.0"
+   VALUE "LegalCopyright", "MIT License"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END
