@@ -42,11 +42,11 @@ The game doesn't receive your input while the menu is open. Button icons follow 
 
 ## Install
 
-1. Close the game.
-2. Download the zip and copy its `Binaries` folder into the `DmC Devil May Cry` folder. In Steam: right click DmC > Manage > Browse local files.
-3. Play and press Back + Start or F1.
+**With the installer:** close the game, run [DmC-Debug-Menu-Setup.exe](https://github.com/RFC12/DmC-Debug-Menu/releases/latest) and choose Install. It finds the game through Steam, doesn't replace files from other mods, and can uninstall too. It isn't signed, so Windows may ask before opening it.
 
-To uninstall, delete `DmC-Debug-Menu.asi` and `.ini` from `Binaries\Win32`, and `dinput8.dll` if no other mod uses it.
+**By hand:** close the game, download the zip and copy its `Binaries` folder into the `DmC Devil May Cry` folder. In Steam: right click DmC > Manage > Browse local files. To uninstall, delete `DmC-Debug-Menu.asi` and `.ini` from `Binaries\Win32`, and `dinput8.dll` if no other mod uses it.
+
+Then play and press Back + Start or F1.
 
 ## Your save
 
@@ -59,17 +59,16 @@ Everything else lasts until you close the game.
 ## Good to know
 
 - **Enemies need a mission.** The training room doesn't include their data. All 18 were spawned in the mission used for testing, and the menu tells you if one isn't available where you are. Aim the camera at the floor, because that's where they appear.
-- **Two versions of the game exe exist on Steam**, one in the regular package and one in the Japanese package. The menu was tested on the Japanese one (build 18562629) at 2560x1080. It looks for the game's code instead of fixed addresses, so it's meant to work on both, but the regular one hasn't been tested. If it isn't recognized, nothing is changed.
+- **Tested on both Steam versions of the game**, the regular package and the Japanese one (build 18562629), at 2560x1080. Everything was tried on the Japanese one. On the regular one: opening the menu, going to a mission, giving orbs and spawning. If the menu doesn't recognize your version, it changes nothing.
 - It isn't the Xbox 360 menu itself. The interface is new, and no file from the console version is used.
-- Still being tested: starting a mission from the menu and unlocking weapons one by one.
-- Vergil's Downfall hasn't been tested.
+- Vergil's Downfall and unlocking weapons one by one haven't been tested.
 - If something fails, open an issue with `Binaries\Win32\DmC-Debug-Menu.log`.
 
 ## How it works
 
 The plugin finds Unreal Engine's object and name tables in memory, takes the player controller and calls `ConsoleCommand` with commands such as `God`, `SpawnEnemy` or `Slomo`, always on the game's own thread. Switches show the game's real state where it can be read, and are set again after a loading screen. The menu is drawn on Direct3D 9 just before each frame is shown.
 
-To build it, install mingw-w64 and run `./build.sh`.
+To build it, install mingw-w64 and run `./build.sh`. It leaves the plugin in `build/`.
 
 ## En español
 
@@ -77,12 +76,11 @@ Un menú de trucos y depuración para **DmC: Devil May Cry** en PC, pensado para
 
 ![El menú en español](docs/es.jpg)
 
-**Instalar:** cierra el juego, descarga el zip y copia su carpeta `Binaries` dentro de la carpeta `DmC Devil May Cry`. En Steam: clic derecho en DmC > Administrar > Ver archivos locales.
+**Instalar:** cierra el juego, abre [DmC-Debug-Menu-Setup.exe](https://github.com/RFC12/DmC-Debug-Menu/releases/latest) y elige Instalar. Encuentra el juego solo y también sirve para desinstalar. No está firmado, así que Windows puede preguntarte antes de abrirlo. Si prefieres hacerlo a mano, descarga el zip y copia su carpeta `Binaries` dentro de la carpeta `DmC Devil May Cry`.
 
 - **Idioma:** sale en español si tu Windows está en español. También se cambia en Ajustes.
 - **Tu partida:** las opciones marcadas «Se guarda» la cambian para siempre. El menú pide confirmación y antes hace una copia en `Binaries\Win32\DmC-Debug-Menu backups`.
 - **Enemigos:** hace falta estar en una misión; la sala de entrenamiento no trae sus datos. Apunta la cámara al suelo.
-- **Desinstalar:** borra `DmC-Debug-Menu.asi` y `.ini` de `Binaries\Win32`.
 
 ## Credits
 
