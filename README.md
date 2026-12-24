@@ -35,6 +35,8 @@ A cheat and debug menu for **DmC: Devil May Cry** on PC, made for a controller. 
 | Second to eighth | B, X, A, RB, LB, RT, LT | ○, □, ✕, R1, L1, R2, L2 | Right click, F, Space, E, Q, R, C |
 | Next or previous group of moves | D-pad right / left | D-pad right / left | X / Z |
 
+![Kat with allies, Vergil from the last fight in mission 2, the fight of mission 20 and Phineas](docs/v14.jpg)
+
 If the monster dies, you go back to being Dante. The pictures are read from your own copy of the game while you play. None is included in the download.
 
 ## Allies
