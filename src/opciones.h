@@ -1,6 +1,6 @@
 /* Todo lo que ofrece el menu. Cada orden es una funcion que el propio juego trae (DVExecFunctions, NTExecFunctions, CheatManager). */
 enum { ACC, SINO, VAL, CONF }; enum { GUARDA = 1, SINPEON = 2 };
-enum { E_NO, E_DIOS, E_GOLPE, E_CUAD, E_DT, E_OVER, E_QUIETOS, E_HUD, E_CAMC, E_IMPACTO, E_PAZ, E_ESC, E_INTRO, E_MAX };
+enum { E_NO, E_DIOS, E_GOLPE, E_CUAD, E_DT, E_OVER, E_QUIETOS, E_HUD, E_CAMC, E_IMPACTO, E_PAZ, E_ESC, E_INTRO, E_LIOS, E_MAX };
 typedef struct { const wchar_t *const *n, *const *d; const char *on, *off; int tipo, marca, est; const wchar_t *const *lista; int nl, val; } Op;
 #include "textos.h"
 #include "textos2.h"
@@ -17,9 +17,9 @@ static Op DANTE[] = {
   { N_FDT, D_FDT, "SetMaxTriggerPoints", 0, ACC },
   { N_COD, D_COD, "OVERDRIVE", 0, ACC } };
 static Op GENTE[] = {
-  { N_CHAR, D_CHAR, 0, 0, VAL, 0, 0, NULL, 34, 0 }, { N_BE, D_BE, "@soy", 0, ACC }, { N_DEF, D_DEF, "@normal", 0, ACC } };
+  { N_CHAR, D_CHAR, 0, 0, VAL, 0, 0, NULL, 33, 0 }, { N_BE, D_BE, "@soy", 0, ACC }, { N_DEF, D_DEF, "@normal", 0, ACC } };
 static Op ALIADOS[] = {
-  { N_ALLY, D_ALLY, 0, 0, VAL, 0, 0, NULL, 23, 0 }, { N_NUM, D_NUM, 0, 0, VAL, 0, 0, N20, 4, 0 },
+  { N_ALLY, D_ALLY, 0, 0, VAL, 0, 0, NULL, 22, 0 }, { N_NUM, D_NUM, 0, 0, VAL, 0, 0, N20, 4, 0 },
   { N_CALL, D_CALL, "@ayuda", 0, ACC }, { N_BYE, D_BYE, "@adios", 0, ACC } };
 static Op ESCENAS[] = {
   { N_SKIP, D_SKIP, "@salta", 0, ACC, SINPEON }, { N_AUTO, D_AUTO, 0, 0, SINO, SINPEON, E_ESC }, { N_INTRO, D_INTRO, 0, 0, SINO, SINPEON, E_INTRO } };
@@ -31,13 +31,14 @@ static Op TIEMPO[] = {
   { N_CAM, D_CAM, "ToggleCombatCameras", "ToggleCombatCameras", SINO, 0, E_CAMC },
   { N_HIT, D_HIT, "ToggleHitStops", "ToggleHitStops", SINO, 0, E_IMPACTO } };
 static Op ENEMIGOS[] = {
-  { N_ENEMY, D_ENEMY, 0, 0, VAL, 0, 0, NULL, 21, 1 },
+  { N_ENEMY, D_ENEMY, 0, 0, VAL, 0, 0, NULL, 20, 1 },
   { N_DIR, D_DIR, 0, 0, VAL, 0, 0, NULL, 5, 0 },
   { N_NUM, D_NUM, 0, 0, VAL, 0, 0, N20, 8, 0 },
   { N_SPAWN, D_SPAWN2, "@aparece", 0, ACC },
   { N_ROOM, D_ROOM, "@sala", 0, ACC },
   { N_KILL, D_KILL, "NTKillAll", 0, ACC },
-  { N_PEACE, D_PEACE, "Peace", "War", SINO, 0, E_PAZ } };
+  { N_PEACE, D_PEACE, "Peace", "War", SINO, 0, E_PAZ },
+  { N_LIOS, D_LIOS, 0, 0, SINO, 0, E_LIOS } };
 static Op ARMAS[] = {
   { N_ALL, D_ALL, "UnlockAllUpgrades", 0, ACC, GUARDA },
   { N_AXE, D_AXE, "UnlockAxe", 0, ACC, GUARDA }, { N_ERYX, D_ERYX, "UnlockGauntlets", 0, ACC, GUARDA },

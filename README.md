@@ -11,10 +11,10 @@ A cheat and debug menu for **DmC: Devil May Cry** on PC, made for a controller. 
 | Tab | Options |
 |---|---|
 | **Dante** | Invulnerable, one-hit kills, quadruple damage, infinite Devil Trigger, infinite Overdrive, fill either one |
-| **Characters** | Play as any of 13 characters or 21 monsters, with a picture of each, and go back to normal |
+| **Characters** | Play as any of 13 characters or 20 monsters, with a picture of each, and go back to normal |
 | **Allies** | Clones of Dante and Vergil, or any monster, that follow you and fight your enemies. Up to 8 |
 | **Time** | Game speed from 0.1x to 3x, freeze everyone else, hide the HUD, field of view, no combat cameras, no hit pause |
-| **Enemies** | Spawn any of 21 enemies in front, behind, to a side or all around, up to 8 at once. Change the enemy of the training room, kill all, stop them from attacking |
+| **Enemies** | Spawn any of 20 enemies in front, behind, to a side or all around, up to 8 at once. Make their blows hurt each other, change the enemy of the training room, kill all, stop them from attacking |
 | **Arsenal** | Unlock everything, or each weapon on its own |
 | **Orbs** | Red and white orbs, upgrade points, gold orbs, more health, more Devil Trigger |
 | **Travel** | Training room, any mission, main menu |
@@ -26,12 +26,14 @@ A cheat and debug menu for **DmC: Devil May Cry** on PC, made for a controller. 
 ![Choosing Vergil in the Characters tab](docs/characters.jpg)
 
 - **Characters:** Dante, white hair, classic, Dark Dante, Neo Dante, Hollow Dante, Vergil and two more of his looks, Kat, Phineas and Mundus in human form. Dante and Vergil fight with their own moves. Those who don't have any (Kat, Phineas and Mundus) fight like Vergil.
-- **Monsters:** you move with the left stick or WASD and attack with the monster's own moves. The main button chains its attacks and each of the others goes straight to one.
+- **Without DLC:** Vergil, Kat, Phineas and Mundus also work without Vergil's Downfall. They all use the Vergil from the last fight, with his Yamato and his moves. The costumes and Vergil's other looks do need their DLC, and the menu says which one.
+- **Monsters:** you move with the left stick or WASD and attack with the monster's own moves. The main button chains its attacks and each of the others goes straight to one. Many have more moves than buttons: change group to reach all of them. The camera moves back for the big ones.
 
 | Attack | Xbox | PlayStation | Keyboard and mouse |
 |---|---|---|---|
 | Chain | Y | △ | Left click |
 | Second to eighth | B, X, A, RB, LB, RT, LT | ○, □, ✕, R1, L1, R2, L2 | Right click, F, Space, E, Q, R, C |
+| Next or previous group of moves | D-pad right / left | D-pad right / left | X / Z |
 
 If the monster dies, you go back to being Dante. The pictures are read from your own copy of the game while you play. None is included in the download.
 
@@ -91,16 +93,18 @@ Everything else lasts until you close the game.
 
 ## Good to know
 
-- **What was tried in 1.3:** the 13 characters and 20 of the 21 monsters one by one in the training room, and Vergil, two monsters, clones and spawning also inside mission 2, always on the Japanese package. Monsters were tested with keyboard and mouse. The controller uses the same code but nobody has tried it yet.
+- **What was tried in 1.4:** every character and every move of the 20 monsters, one after another, in the training room and again inside mission 2. Also the fight with Vergil in mission 20 as Dante, as Kat and as a monster. This was done on the Japanese package. On the regular one, everything was done in the training room, with and without the DLC. Monsters were tested with the menu's own test tool, keyboard and mouse. The controller uses the same code but nobody has told me yet how it goes.
+- **Bosses keep their own rules.** The Vergil of mission 20 blocks nearly everything until he's open, whoever you are.
+- **The Wisp from Vergil's Downfall is gone from the list.** Out of its mission it closed the game now and then just by appearing, even without playing as it.
 - **Scenes:** skipping was tested with the ones that open mission 2, which are made in real time. Filmed scenes are skipped the same way as the logos, but no mission with one was played.
 - **During a scene** you can't change character or call anybody: the menu asks you to wait or skip it. If you're a monster, you become Dante while it lasts.
 - **The giants aren't in the list** (Poison, Bob Barbas and Mundus as a demon), and neither is the Imprisoner. They only work in their own arenas, and the last one closed the game.
-- **Boss fights** with allies haven't been tested. Bosses only pay attention to you, although their blows also reach whoever is close.
+- **Boss fights** with allies have hardly been tested. Bosses only pay attention to you, although their blows also reach whoever is close.
 - **1.0 was tested on both Steam versions of the game**, the regular package and the Japanese one (build 18562629), at 2560x1080. Everything was tried on the Japanese one. On the regular one: opening the menu, going to a mission, giving orbs and spawning. If the menu doesn't recognize your version, it changes nothing.
 - It isn't the Xbox 360 menu itself. The interface is new, and no file from the console version is used.
 - **Languages:** automatic detection was tested in the game with Spanish and Japanese, and with the text files of all ten outside it. On the game screen, eight were checked: English, Spanish, German, French, Italian, Russian, Portuguese and Japanese.
 - **Options that did nothing:** in 1.0 and 1.1, with the game in Japanese, the menu said to start playing first even during a mission. Fixed in 1.2. If it happens to you, update.
-- Vergil's Downfall and unlocking weapons one by one haven't been tested.
+- The missions of Vergil's Downfall and unlocking weapons one by one haven't been tested.
 - If something fails, open an issue with `Binaries\Win32\DmC-Debug-Menu.log`.
 
 ## How it works
@@ -119,7 +123,7 @@ Un menú de trucos y depuración para **DmC: Devil May Cry** en PC, pensado para
 
 - **Idioma:** se abre solo en el idioma de tu juego. Tiene los diez que el juego ofrece en Steam, y también se cambia en Ajustes.
 - **Tu partida:** las opciones marcadas «Se guarda» la cambian para siempre. El menú pide confirmación y antes hace una copia en `Binaries\Win32\DmC-Debug-Menu backups`.
-- **Personajes:** juega con 13 personajes o 21 monstruos, cada uno con su imagen. Los que no tienen golpes propios pelean como Vergil.
+- **Personajes:** juega con 13 personajes o 20 monstruos, cada uno con su imagen. Los que no tienen golpes propios pelean como Vergil.
 - **Aliados:** clones de Dante y Vergil, o cualquier monstruo, que te siguen y pelean por su cuenta contra tus enemigos.
 - **Enemigos:** salen delante, detrás, a un lado o alrededor, también en la sala de entrenamiento, donde además puedes cambiar el enemigo.
 - **Escenas:** salta la que se está viendo, sáltalas siempre o quita los logos al abrir el juego.
